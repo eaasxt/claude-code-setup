@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Logs
+*.log
+logs/
+*.err
+
+# Model files (too large for git)
+*.bin
+*.safetensors
+*.ckpt
+*.pth
+*.pt
+gpt-oss-20b/
+models/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Claude specific
+settings.local.json
+session_*.json
+context/session_*
+archives/
+downloads/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+*.backup
+
+# Sensitive data
+.env
+.env.local
+secrets/
+credentials/
+*.key
+*.pem
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
